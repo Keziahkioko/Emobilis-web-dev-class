@@ -1,0 +1,21 @@
+h2{
+    text-align: left;
+    color: black;
+
+}
+ol {
+  list-style-type: lower-alpha;
+  background: aliceblue;
+  padding: 20px;
+  border-radius: 10px;
+  width: 220px;
+}
+
+ul {
+  list-style-type: square;
+  background: beige;
+  padding: 20px;
+  border-radius: 10px;
+  width: 220px;
+}
+
